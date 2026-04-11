@@ -82,13 +82,39 @@ The combo chart was the most effective visualization, as it allowed simultaneous
 
 ---
 
+
 ## Project Screenshots
 
-### Dashboard
-![Dashboard](screenshots/dashboard.png)
+### 📊 Dashboard
+This dashboard provides an interactive overview of global COVID-19 trends, including confirmed cases, recoveries, and death rates across different regions.
+![Dashboard](Screenshots/dashboard.png)
 
-### Analysis Summary
-![Analysis](screenshots/analysis_summary.png)
+---
 
-### Lookup Analysis
-![Lookup](screenshots/lookup_analysis.png)
+### 📈 Analysis Summary
+This section highlights key metrics such as infection rate, recovery rate, and death rate using calculated fields and pivot tables for better insights.
+![Analysis](Screenshots/analysis_summary.png)
+
+---
+
+### 🔍 Lookup Analysis
+This view demonstrates the use of lookup functions (VLOOKUP/HLOOKUP) to retrieve country-specific COVID-19 data dynamically.
+![Lookup](Screenshots/lookup_analysis.png)
+
+---
+
+### 🧮 Calculations
+This section shows how key COVID-19 metrics were calculated using Excel formulas and logic.
+![Calculations](Screenshots/calculations.png)
+
+---
+
+### ❓ Business Questions
+This sheet contains analytical questions and insights derived from the dataset.
+![Questions](Screenshots/questions.png)
+
+---
+
+### 📂 Raw Data
+Original dataset used for analysis before cleaning and transformation.
+![Raw Data](Screenshots/raw_data.png)
